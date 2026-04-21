@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión Docente - ITLA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        .navbar-itla { background-color: #003087; }
+        .header-page { background: linear-gradient(135deg, #003087, #0056b3); color: white; padding: 60px 0; }
+        .footer-itla { background-color: #003087; color: white; }
+        .btn-itla { background-color: #003087; color: white; }
+        .btn-itla:hover { background-color: #0056b3; color: white; }
+        .herramienta-card { transition: 0.2s; }
+        .herramienta-card:hover { transform: scale(1.02); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-itla sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="Logo ITLA" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cafedigital.html">Café Digital</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gestiondocente.html">Gestión Docente</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="header-page text-center">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Inicio</a></li>
+                    <li class="breadcrumb-item text-white active">Gestión Docente</li>
+                </ol>
+            </nav>
+            <i class="bi bi-person-workspace display-4 mb-3"></i>
+            <h1 class="display-5 fw-bold">Gestión Docente</h1>
+            <p class="lead text-white-50">Recursos y herramientas para los profesores del ITLA</p>
+        </div>
+    </div>
+
+    <div class="container my-5">
+
+        <!-- accesos rapidos para docentes -->
+        <h3 class="fw-bold text-center mb-4">Accesos para Docentes</h3>
+
+        <div class="row g-4 mb-5">
+
+            <!-- aula virtual -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow rounded-4 h-100 herramienta-card">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-primary text-white rounded-4 p-3 d-inline-block mb-3">
+                            <i class="bi bi-laptop-fill fs-2"></i>
+                        </div>
+                        <h5 class="fw-bold">Aula Virtual</h5>
+                        <p class="text-muted small">
+                            Accede a la plataforma Moodle del ITLA para gestionar tus cursos, 
+                            subir materiales y comunicarte con tus estudiantes.
+                        </p>
+                        <a href="https://aulavirtual.itla.edu.do" target="_blank" class="btn btn-primary rounded-pill w-100">
+                            <i class="bi bi-box-arrow-up-right me-2"></i>Acceder al Aula Virtual
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- campus virtual -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow rounded-4 h-100 herramienta-card">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-success text-white rounded-4 p-3 d-inline-block mb-3">
+                            <i class="bi bi-building-fill fs-2"></i>
+                        </div>
+                        <h5 class="fw-bold">Campus Virtual</h5>
+                        <p class="text-muted small">
+                            Sistema de gestión académica del ITLA. Registra notas, asistencia 
+                            y consulta información académica de tus estudiantes.
+                        </p>
+                        <a href="https://sigeiacademico.itla.edu.do" target="_blank" class="btn btn-success rounded-pill w-100">
+                            <i class="bi bi-box-arrow-up-right me-2"></i>Ir al Campus Virtual
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- cafe digital -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow rounded-4 h-100 herramienta-card">
+                    <div class="card-body text-center p-4">
+                        <div class="bg-warning text-dark rounded-4 p-3 d-inline-block mb-3">
+                            <i class="bi bi-cup-hot-fill fs-2"></i>
+                        </div>
+                        <h5 class="fw-bold">Café Digital</h5>
+                        <p class="text-muted small">
+                            Formación continua para docentes. Accede a webinars, tutoriales 
+                            y recursos para mejorar tu práctica docente.
+                        </p>
+                        <a href="cafedigital.html" class="btn btn-warning text-dark rounded-pill w-100">
+                            <i class="bi bi-arrow-right me-2"></i>Ir al Café Digital
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- guias y manuales usando lista de bootstrap -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-6">
+                <div class="card border-0 shadow rounded-4 h-100">
+                    <div class="card-header bg-primary text-white rounded-top-4 py-3">
+                        <h5 class="mb-0"><i class="bi bi-book-fill me-2"></i>Guías y Manuales</h5>
+                    </div>
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-file-pdf-fill text-danger fs-4"></i>
+                            <div>
+                                <div class="fw-semibold">Manual del Docente ITLA</div>
+                                <small class="text-muted">Guía completa de procedimientos</small>
+                            </div>
+                            <i class="bi bi-download ms-auto text-muted"></i>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-file-pdf-fill text-danger fs-4"></i>
+                            <div>
+                                <div class="fw-semibold">Guía de Uso del Aula Virtual</div>
+                                <small class="text-muted">Tutorial paso a paso de Moodle</small>
+                            </div>
+                            <i class="bi bi-download ms-auto text-muted"></i>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-file-pdf-fill text-danger fs-4"></i>
+                            <div>
+                                <div class="fw-semibold">Reglamento Académico</div>
+                                <small class="text-muted">Normativas y reglamentos internos</small>
+                            </div>
+                            <i class="bi bi-download ms-auto text-muted"></i>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                            <i class="bi bi-file-word-fill text-primary fs-4"></i>
+                            <div>
+                                <div class="fw-semibold">Plantilla de Sílabo</div>
+                                <small class="text-muted">Plantilla oficial para cursos</small>
+                            </div>
+                            <i class="bi bi-download ms-auto text-muted"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- procesos importantes -->
+            <div class="col-md-6">
+                <div class="card border-0 shadow rounded-4 h-100">
+                    <div class="card-header bg-success text-white rounded-top-4 py-3">
+                        <h5 class="mb-0"><i class="bi bi-list-check me-2"></i>Procesos Importantes</h5>
+                    </div>
+                    <div class="card-body">
+                        <!-- usando progress bars de bootstrap 5.3 -->
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-semibold small">Registro de Notas</span>
+                                <span class="badge bg-success">Abierto</span>
+                            </div>
+                            <div class="progress rounded-pill" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 75%"></div>
+                            </div>
+                            <small class="text-muted">Período: Enero - Mayo 2025</small>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-semibold small">Evaluación Docente</span>
+                                <span class="badge bg-warning text-dark">Próximo</span>
+                            </div>
+                            <div class="progress rounded-pill" style="height: 8px;">
+                                <div class="progress-bar bg-warning" style="width: 40%"></div>
+                            </div>
+                            <small class="text-muted">Período: Junio 2025</small>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-semibold small">Carga Académica</span>
+                                <span class="badge bg-primary">En curso</span>
+                            </div>
+                            <div class="progress rounded-pill" style="height: 8px;">
+                                <div class="progress-bar bg-primary" style="width: 60%"></div>
+                            </div>
+                            <small class="text-muted">Semestre 2025-01</small>
+                        </div>
+
+                        <div class="d-grid mt-3">
+                            <a href="https://sigeiacademico.itla.edu.do" target="_blank" class="btn btn-outline-success rounded-pill">
+                                <i class="bi bi-arrow-right me-2"></i>Gestionar mis procesos
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- contacto de soporte para docentes -->
+        <div class="bg-light rounded-4 p-4">
+            <h4 class="fw-bold mb-3 text-center">¿Necesitas ayuda?</h4>
+            <div class="row g-3 text-center">
+                <div class="col-md-4">
+                    <i class="bi bi-headset text-primary fs-1 mb-2 d-block"></i>
+                    <h6 class="fw-bold">Soporte Técnico</h6>
+                    <p class="text-muted small">Para problemas con plataformas digitales</p>
+                    <a href="contacto.html" class="btn btn-sm btn-outline-primary rounded-pill">Contactar</a>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-mortarboard text-success fs-1 mb-2 d-block"></i>
+                    <h6 class="fw-bold">Vicerrectoría Académica</h6>
+                    <p class="text-muted small">Para asuntos académicos y curriculares</p>
+                    <a href="contacto.html" class="btn btn-sm btn-outline-success rounded-pill">Contactar</a>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-telephone text-warning fs-1 mb-2 d-block"></i>
+                    <h6 class="fw-bold">Teléfonos Directos</h6>
+                    <p class="text-muted small">(809)-738-4852 / (809)-793-2557</p>
+                    <a href="tel:8097384852" class="btn btn-sm btn-outline-warning rounded-pill">Llamar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-itla mt-5 py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="Logo ITLA" height="60" class="mb-3">
+                    <p class="text-white-50">Instituto Tecnológico de Las Américas</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Contacto</h5>
+                    <p class="text-white-50"><i class="bi bi-geo-alt-fill me-2"></i>Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.</p>
+                    <p class="text-white-50"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-738-4852</p>
+                    <p class="text-white-50"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-793-2557</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Más páginas</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="cafedigital.html" class="text-white-50 text-decoration-none">Café Digital</a></li>
+                        <li><a href="transparencia.html" class="text-white-50 text-decoration-none">Transparencia</a></li>
+                        <li><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4">
+            <p class="text-center text-white-50 mb-0">&copy; 2025 ITLA - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

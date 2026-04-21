@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rectoría - ITLA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        .navbar-itla { background-color: #003087; }
+        .header-page { background: linear-gradient(135deg, #003087, #0056b3); color: white; padding: 60px 0; }
+        .footer-itla { background-color: #003087; color: white; }
+        .btn-itla { background-color: #003087; color: white; }
+        .btn-itla:hover { background-color: #0056b3; color: white; }
+        .rector-card { border-top: 5px solid #003087; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-itla sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="Logo ITLA" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quienessomos.html">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="rectoria.html">Rectoría</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="header-page text-center">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Inicio</a></li>
+                    <li class="breadcrumb-item text-white active">Rectoría</li>
+                </ol>
+            </nav>
+            <i class="bi bi-person-badge-fill display-4 mb-3"></i>
+            <h1 class="display-5 fw-bold">Rectoría del ITLA</h1>
+            <p class="lead text-white-50">Conoce la dirección institucional del ITLA</p>
+        </div>
+    </div>
+
+    <div class="container my-5">
+
+        <!-- mensaje del rector -->
+        <div class="row align-items-center g-5 mb-5">
+            <div class="col-md-4 text-center">
+                <!-- imagen placeholder del rector -->
+                <div class="card border-0 shadow-lg rounded-4 p-4 rector-card">
+                    <div class="bg-light rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center"
+                         style="width: 150px; height: 150px;">
+                         
+                        <img src="https://media.acento.com.do/media/storage02/uploads/2022/12/jimmy-rosario-bernard.webp" 
+     alt="Rector del ITLA Jimmy Rosario Bernard"
+     class="rounded-circle mx-auto d-block mb-3"
+     style="width: 150px; height: 150px; object-fit: cover;">
+                    </div>
+                    <h4 class="fw-bold mb-1">Jimmy Rosario Bernard</h4>
+                    <p class="text-muted mb-3">Instituto Tecnológico de Las Américas</p>
+                    <div class="d-flex justify-content-center gap-2">
+                        <span class="badge bg-primary">Rector</span>
+                        <span class="badge bg-secondary">ITLA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-8">
+                <!-- mensaje simulado del rector en un blockquote -->
+                <div class="bg-light rounded-4 p-4 mb-4">
+                    <i class="bi bi-quote text-primary fs-1 d-block mb-2"></i>
+                    <blockquote class="blockquote">
+                        <p class="lead fst-italic text-muted">
+                            "El ITLA tiene el compromiso de formar técnicos superiores de excelencia, 
+                            capaces de transformar nuestra sociedad a través de la tecnología. 
+                            Nuestra misión es brindar una educación de calidad accesible para todos los 
+                            jóvenes dominicanos, preparándolos para los desafíos del mundo digital."
+                        </p>
+                    </blockquote>
+                    <hr>
+                    <p class="fw-bold mb-0">Jimmy Rosario Bernard</p>
+                    <small class="text-muted">Instituto Tecnológico de Las Américas</small>
+                </div>
+                <a href="contacto.html" class="btn btn-itla rounded-pill px-4">
+                    <i class="bi bi-envelope-fill me-2"></i>Contactar Rectoría
+                </a>
+            </div>
+        </div>
+
+        <!-- estructura de vicerrectorias -->
+        <h3 class="fw-bold text-center mb-4">Estructura de la Alta Dirección</h3>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card border-0 shadow rounded-4 h-100 text-center p-4">
+                    <i class="bi bi-building text-primary fs-1 mb-3"></i>
+                    <h5 class="fw-bold">Vicerrectoría Académica</h5>
+                    <p class="text-muted small">
+                        Responsable de la gestión y coordinación de todos los programas 
+                        académicos, currículos y procesos de enseñanza del ITLA.
+                    </p>
+                    <div class="mt-auto">
+                        <span class="badge bg-primary">Área Académica</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow rounded-4 h-100 text-center p-4">
+                    <i class="bi bi-cash-coin text-success fs-1 mb-3"></i>
+                    <h5 class="fw-bold">Vicerrectoría Administrativa y Financiera</h5>
+                    <p class="text-muted small">
+                        Gestiona los recursos financieros, humanos y materiales de la institución 
+                        para asegurar su correcto funcionamiento.
+                    </p>
+                    <div class="mt-auto">
+                        <span class="badge bg-success">Área Administrativa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow rounded-4 h-100 text-center p-4">
+                    <i class="bi bi-globe text-warning fs-1 mb-3"></i>
+                    <h5 class="fw-bold">Vicerrectoría de Extensión y Vinculación Social</h5>
+                    <p class="text-muted small">
+                        Coordina las actividades de extensión, vinculación con la comunidad 
+                        y relaciones con el sector productivo nacional e internacional.
+                    </p>
+                    <div class="mt-auto">
+                        <span class="badge bg-warning text-dark">Área de Extensión</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- funciones de la rectoria -->
+        <div class="bg-light rounded-4 p-4 mb-5">
+            <h4 class="fw-bold mb-4">Funciones de la Rectoría</h4>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-check-circle-fill text-primary mt-1 flex-shrink-0 fs-5"></i>
+                        <div>
+                            <h6 class="fw-semibold mb-1">Dirección Institucional</h6>
+                            <p class="text-muted small mb-0">Dirigir y coordinar todas las actividades académicas y administrativas del ITLA.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-check-circle-fill text-primary mt-1 flex-shrink-0 fs-5"></i>
+                        <div>
+                            <h6 class="fw-semibold mb-1">Representación Oficial</h6>
+                            <p class="text-muted small mb-0">Representar al ITLA ante organismos nacionales e internacionales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-check-circle-fill text-primary mt-1 flex-shrink-0 fs-5"></i>
+                        <div>
+                            <h6 class="fw-semibold mb-1">Planificación Estratégica</h6>
+                            <p class="text-muted small mb-0">Desarrollar y ejecutar el plan estratégico institucional.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-check-circle-fill text-primary mt-1 flex-shrink-0 fs-5"></i>
+                        <div>
+                            <h6 class="fw-semibold mb-1">Gestión de Calidad</h6>
+                            <p class="text-muted small mb-0">Velar por la calidad de los programas académicos y servicios institucionales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- datos de contacto de rectoria -->
+        <div class="card border-0 shadow rounded-4">
+            <div class="card-body p-4">
+                <h5 class="fw-bold mb-3"><i class="bi bi-telephone-fill text-primary me-2"></i>Contactar a la Rectoría</h5>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <p class="mb-1"><strong>Dirección:</strong></p>
+                        <p class="text-muted">Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="mb-1"><strong>Teléfonos:</strong></p>
+                        <p class="text-muted">
+                            <a href="tel:8097384852" class="text-decoration-none">(809)-738-4852</a><br>
+                            <a href="tel:8097932557" class="text-decoration-none">(809)-793-2557</a>
+                        </p>
+                    </div>
+                </div>
+                <a href="contacto.html" class="btn btn-itla rounded-pill px-4">
+                    <i class="bi bi-envelope me-2"></i>Enviar mensaje a la Rectoría
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-itla mt-5 py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="Logo ITLA" height="60" class="mb-3">
+                    <p class="text-white-50">Instituto Tecnológico de Las Américas</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Contacto</h5>
+                    <p class="text-white-50"><i class="bi bi-geo-alt-fill me-2"></i>Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.</p>
+                    <p class="text-white-50"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-738-4852</p>
+                    <p class="text-white-50"><i class="bi bi-telephone-fill me-2"></i>Tel: (809)-793-2557</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Más páginas</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="quienessomos.html" class="text-white-50 text-decoration-none">Quiénes Somos</a></li>
+                        <li><a href="calidad.html" class="text-white-50 text-decoration-none">Calidad en la Gestión</a></li>
+                        <li><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4">
+            <p class="text-center text-white-50 mb-0">&copy; 2025 ITLA - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
